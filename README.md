@@ -3,7 +3,7 @@
 
 <img src="assets/banner.png" width="100%" alt="Nata Data Visualization Banner"/>
 
-# NATA
+# YENI NATALIA
 ### INFORMATICS ENGINEERING STUDENT
 
 **DATA ANALYTICS · WEB DEVELOPMENT · CYBERSECURITY**
